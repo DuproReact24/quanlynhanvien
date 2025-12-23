@@ -1,0 +1,2 @@
+# Dependencies cho ứng dụng Quản lý Nhân viên
+pymongo==4.6.1
